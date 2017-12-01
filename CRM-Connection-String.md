@@ -15,3 +15,5 @@
 
 ### CRM IFD
 `AuthType=IFD;Url=http://contoso:8080/Test; HomeRealmUri=https://server-1.server.com/adfs/services/trust/mex/;Domain=CONTOSO; Username=jsmith; Password=passcode`
+
+MSDN Reference  https://msdn.microsoft.com/en-us/library/mt608573.aspx
