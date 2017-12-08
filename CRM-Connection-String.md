@@ -16,4 +16,9 @@
 ### CRM IFD
 `AuthType=IFD;Url=http://contoso:8080/Test; HomeRealmUri=https://server-1.server.com/adfs/services/trust/mex/;Domain=CONTOSO; Username=jsmith; Password=passcode`
 
+## Timeout
+To increase the Timeout for the Connection add `Timeout=<TimeInMinutes>` to the Connection String
+
+e.g. `AuthType=AD;Url=http://contoso:8080/Test; Timeout=5`
+
 MSDN Reference  https://msdn.microsoft.com/en-us/library/mt608573.aspx
