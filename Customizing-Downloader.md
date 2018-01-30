@@ -21,3 +21,5 @@ In the new Window choose a Folder Path if you use this for the first time (on th
 ![DownloadDialog](https://github.com/jhueppauff/Dynamics365-Customizing-Downloader/blob/master/Media/DownloadDialog.PNG)
 
 Press Download to start the Download and extraction of the Solution.
+
+Every Error will be reported in the Status Window
