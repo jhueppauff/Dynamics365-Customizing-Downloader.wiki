@@ -5,6 +5,8 @@
 
 [Solution Downloader](https://github.com/jhueppauff/Dynamics365-Customizing-Downloader/wiki/Solution-Downloader)
 
+[Update Connection Settings](https://github.com/jhueppauff/Dynamics365-Customizing-Downloader/wiki/Update-CRM-Connection)
+
 # FAQ
 
 [FAQ](https://github.com/jhueppauff/Dynamics365-Customizing-Downloader/wiki/FAQ)
